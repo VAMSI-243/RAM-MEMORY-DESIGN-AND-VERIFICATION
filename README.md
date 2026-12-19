@@ -189,7 +189,7 @@ RAM-Memory-Design-and-Verification/
 
 ### Coverage Reports
 
-<img width="835" height="792" alt="coverage1" src="https://github.com/user-attachments/assets/f78027e5-a238-46cc-a119-622e0390a1c8" />
+<img width="1095" height="822" alt="image" src="https://github.com/user-attachments/assets/0bc6b940-1c65-4f7c-a3da-8a7bf52c00e7" />
 <img width="1046" height="814" alt="image" src="https://github.com/user-attachments/assets/6c1652a4-cfe4-469f-bc6e-6226a1ea366a" />
 <img width="1013" height="390" alt="image" src="https://github.com/user-attachments/assets/b5d75b97-8832-471e-9689-47413adc0f4c" />
 
